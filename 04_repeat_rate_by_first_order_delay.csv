@@ -1,0 +1,5 @@
+first_order_bucket,customers,returned,repeat_rate_pct
+1. On time,24825,8735,35.2
+2. 1-3 days late,1370,426,31.1
+3. 4-7 days late,1197,330,27.6
+4. 8+ days late,433,82,18.9

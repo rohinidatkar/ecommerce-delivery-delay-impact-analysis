@@ -1,0 +1,5 @@
+delay_bucket,orders,avg_review,pct_1_2_star
+1. On time,41843,4.26,4.9
+2. 1-3 days late,2313,3.91,6.8
+3. 4-7 days late,2005,3.35,17.3
+4. 8+ days late,733,2.16,67.7

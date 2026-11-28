@@ -1,0 +1,71 @@
+{
+  "orders": 46894,
+  "customers": 29719,
+  "gmv_inr": 83653822.0,
+  "aov_inr": 1784.0,
+  "late_pct": 10.8,
+  "avg_review": 4.17,
+  "review_on_time": 4.26,
+  "review_8plus": 2.16,
+  "review_1_3": 3.91,
+  "review_4_7": 3.35,
+  "pct_low_on_time": 4.9,
+  "pct_low_8plus": 67.7,
+  "spearman_delay_review": -0.26,
+  "repeat_on_time_pct": 35.2,
+  "repeat_late_pct": 27.9,
+  "gap_pp": 7.3,
+  "gap_ci_low_pp": 5.5,
+  "gap_ci_high_pp": 8.8,
+  "chi2_p": 3.3152887342224467e-15,
+  "cohort_size": 27825,
+  "late_first_order_customers": 3000,
+  "orders_per_returner": 1.68,
+  "repeat_order_value_inr": 1795.0,
+  "lost_customers": 218,
+  "lost_revenue_inr": 655342,
+  "top10_sellers_share_late_pct": 55.1,
+  "n_chronic_sellers": 26,
+  "n_sellers_total": 300,
+  "chronic_late_rate_pct": 59.9,
+  "other_late_rate_pct": 7.4,
+  "chronic_share_of_gmv_pct": 6.5,
+  "cat_late_min": 10.1,
+  "cat_late_max": 11.4,
+  "state_late_min": 9.9,
+  "state_late_max": 11.9,
+  "gmv_share_lost_pct": 0.78,
+  "assumptions": {
+    "ticket_rate": 0.4,
+    "ticket_cost_inr": 60
+  },
+  "scenarios": [
+    {
+      "fix_effectiveness_pct": 50,
+      "late_first_orders_prevented": 468,
+      "repeat_customers_recovered": 34,
+      "recovered_revenue_inr": 102212,
+      "late_orders_prevented_all": 797,
+      "support_cost_saved_inr": 19132,
+      "total_benefit_inr": 121344
+    },
+    {
+      "fix_effectiveness_pct": 75,
+      "late_first_orders_prevented": 702,
+      "repeat_customers_recovered": 51,
+      "recovered_revenue_inr": 153318,
+      "late_orders_prevented_all": 1196,
+      "support_cost_saved_inr": 28698,
+      "total_benefit_inr": 182016
+    },
+    {
+      "fix_effectiveness_pct": 100,
+      "late_first_orders_prevented": 936,
+      "repeat_customers_recovered": 68,
+      "recovered_revenue_inr": 204424,
+      "late_orders_prevented_all": 1594,
+      "support_cost_saved_inr": 38264,
+      "total_benefit_inr": 242687
+    }
+  ]
+}
